@@ -5,7 +5,7 @@
 
 <!-- Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Embedded+Systems+%26+Firmware+Engineer;Nordic+nRF5340+%7C+STM32+%7C+ESP32+%7C+KiCad;Open+to+Embedded+Engineer+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Embedded+Systems+%26+Firmware+Engineer;ARM7+LPC2129+%7C+STM32+%7C+ESP32+%7C+KiCad;Open+to+Embedded+Engineer+Roles" alt="Typing SVG" />
 </p>
 
 <!-- Profile Badges -->
