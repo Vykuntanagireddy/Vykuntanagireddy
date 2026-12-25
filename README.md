@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:1E1B4B,75:4C1D95,100:0284C7&height=200&section=header&text=Sandireddy%20Vykunta%20Nagireddy&fontSize=34&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20%7C%20c/c++%20programming%20%7C%20Firmware&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:1E1B4B,75:4C1D95,100:0284C7&height=200&section=header&text=Sandireddy%20Vykunta%20Nagireddy&fontSize=34&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20%7C%20c/(c++)%20programming%20%7C%20Firmware&descAlignY=58&descSize=16" width="100%" />
 </p>
 
 <!-- Typing SVG -->
