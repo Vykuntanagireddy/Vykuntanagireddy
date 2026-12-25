@@ -49,4 +49,5 @@ Final-year Electronics and Communication Engineering student with hands-on exper
 ## 🛠️ Tech Stack
 
 <p align="left">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="
