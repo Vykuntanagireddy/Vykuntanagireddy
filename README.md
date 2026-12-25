@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Sandireddy%20Vykunta%20Nagireddy&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20%7C%20PCB%20Design%20%7C%20Firmware&descAlignY=62&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:1E1B4B,75:4C1D95,100:0284C7&height=200&section=header&text=Sandireddy%20Vykunta%20Nagireddy&fontSize=34&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20%7C%20PCB%20Design%20%7C%20Firmware&descAlignY=58&descSize=16" width="100%" />
 </p>
 
 <!-- Typing SVG -->
@@ -10,9 +10,9 @@
 
 <!-- Profile Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vykuntanagireddy&color=blue&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Chennai%2C%20Tamil%20Nadu-India-D97706?style=for-the-badge" alt="Location" />
-  <img src="https://img.shields.io/badge/Open%20To-Embedded%20Roles-2EA44F?style=for-the-badge" alt="Status" />
+  <img src="https://komarev.com/ghpvc/?username=Vykuntanagireddy&color=6366F1&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Chennai%2C%20Tamil%20Nadu-India-8B5CF6?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/Open%20To-Embedded%20Roles-0EA5E9?style=for-the-badge" alt="Status" />
 </p>
 
 ---
@@ -201,5 +201,5 @@ timeline
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,25:4C1D95,60:1E1B4B,100:0D1117&height=110&section=footer" width="100%" alt="footer" />
 </p>
